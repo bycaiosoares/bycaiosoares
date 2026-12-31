@@ -2,7 +2,7 @@ name: Generate Snake
 
 on:
   schedule:
-    # Executa todos os dias às 03:00 UTC (00:00 horário de Brasília)
+    # Runs daily at 03:00 UTC (00:00 BRT)
     - cron: "0 3 * * *"
   workflow_dispatch:
   push:
@@ -18,13 +18,13 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate github-contribution-grid-snake.svg
+      - name: Generate Twin Peaks crimson snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#b91c1c
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#dc2626
 
       - name: Push snake SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
