@@ -12,35 +12,37 @@
 
 <!-- CHESS:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./chess/board-dark.svg?v=1-0" />
-  <source media="(prefers-color-scheme: light)" srcset="./chess/board-light.svg?v=1-0" />
-  <img alt="Black Lodge Chess — White to move" src="./chess/board-dark.svg?v=1-0" width="460" />
+  <source media="(prefers-color-scheme: dark)" srcset="./chess/board-dark.svg?v=1-1" />
+  <source media="(prefers-color-scheme: light)" srcset="./chess/board-light.svg?v=1-1" />
+  <img alt="Black Lodge Chess — Black to move" src="./chess/board-dark.svg?v=1-1" width="460" />
 </picture>
 
 <details>
-<summary><strong>Play a move</strong> — White to move</summary>
+<summary><strong>Play a move</strong> — Black to move</summary>
 
 Pick any legal destination below and submit the pre-filled issue to move the piece on this board.
 
 | Piece | From | Legal moves |
 | :---: | :---: | :--- |
-| ♙ Pawn | `a2` | [a3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20a2a3&body=Just%20click%20%22Create%22%20to%20play%20a2%20%E2%86%92%20a3%20in%20the%20Black%20Lodge.) · [a4](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20a2a4&body=Just%20click%20%22Create%22%20to%20play%20a2%20%E2%86%92%20a4%20in%20the%20Black%20Lodge.) |
-| ♙ Pawn | `b2` | [b3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20b2b3&body=Just%20click%20%22Create%22%20to%20play%20b2%20%E2%86%92%20b3%20in%20the%20Black%20Lodge.) · [b4](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20b2b4&body=Just%20click%20%22Create%22%20to%20play%20b2%20%E2%86%92%20b4%20in%20the%20Black%20Lodge.) |
-| ♙ Pawn | `c2` | [c3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20c2c3&body=Just%20click%20%22Create%22%20to%20play%20c2%20%E2%86%92%20c3%20in%20the%20Black%20Lodge.) · [c4](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20c2c4&body=Just%20click%20%22Create%22%20to%20play%20c2%20%E2%86%92%20c4%20in%20the%20Black%20Lodge.) |
-| ♙ Pawn | `d2` | [d3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20d2d3&body=Just%20click%20%22Create%22%20to%20play%20d2%20%E2%86%92%20d3%20in%20the%20Black%20Lodge.) · [d4](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20d2d4&body=Just%20click%20%22Create%22%20to%20play%20d2%20%E2%86%92%20d4%20in%20the%20Black%20Lodge.) |
-| ♙ Pawn | `e2` | [e3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20e2e3&body=Just%20click%20%22Create%22%20to%20play%20e2%20%E2%86%92%20e3%20in%20the%20Black%20Lodge.) · [e4](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20e2e4&body=Just%20click%20%22Create%22%20to%20play%20e2%20%E2%86%92%20e4%20in%20the%20Black%20Lodge.) |
-| ♙ Pawn | `f2` | [f3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20f2f3&body=Just%20click%20%22Create%22%20to%20play%20f2%20%E2%86%92%20f3%20in%20the%20Black%20Lodge.) · [f4](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20f2f4&body=Just%20click%20%22Create%22%20to%20play%20f2%20%E2%86%92%20f4%20in%20the%20Black%20Lodge.) |
-| ♙ Pawn | `g2` | [g3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20g2g3&body=Just%20click%20%22Create%22%20to%20play%20g2%20%E2%86%92%20g3%20in%20the%20Black%20Lodge.) · [g4](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20g2g4&body=Just%20click%20%22Create%22%20to%20play%20g2%20%E2%86%92%20g4%20in%20the%20Black%20Lodge.) |
-| ♙ Pawn | `h2` | [h3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20h2h3&body=Just%20click%20%22Create%22%20to%20play%20h2%20%E2%86%92%20h3%20in%20the%20Black%20Lodge.) · [h4](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20h2h4&body=Just%20click%20%22Create%22%20to%20play%20h2%20%E2%86%92%20h4%20in%20the%20Black%20Lodge.) |
-| ♘ Knight | `b1` | [a3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20b1a3&body=Just%20click%20%22Create%22%20to%20play%20b1%20%E2%86%92%20a3%20in%20the%20Black%20Lodge.) · [c3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20b1c3&body=Just%20click%20%22Create%22%20to%20play%20b1%20%E2%86%92%20c3%20in%20the%20Black%20Lodge.) |
-| ♘ Knight | `g1` | [f3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20g1f3&body=Just%20click%20%22Create%22%20to%20play%20g1%20%E2%86%92%20f3%20in%20the%20Black%20Lodge.) · [h3](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20g1h3&body=Just%20click%20%22Create%22%20to%20play%20g1%20%E2%86%92%20h3%20in%20the%20Black%20Lodge.) |
+| ♞ Knight | `b8` | [a6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20b8a6&body=Just%20click%20%22Create%22%20to%20play%20b8%20%E2%86%92%20a6%20in%20the%20Black%20Lodge.) · [c6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20b8c6&body=Just%20click%20%22Create%22%20to%20play%20b8%20%E2%86%92%20c6%20in%20the%20Black%20Lodge.) |
+| ♞ Knight | `g8` | [f6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20g8f6&body=Just%20click%20%22Create%22%20to%20play%20g8%20%E2%86%92%20f6%20in%20the%20Black%20Lodge.) · [h6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20g8h6&body=Just%20click%20%22Create%22%20to%20play%20g8%20%E2%86%92%20h6%20in%20the%20Black%20Lodge.) |
+| ♟ Pawn | `a7` | [a6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20a7a6&body=Just%20click%20%22Create%22%20to%20play%20a7%20%E2%86%92%20a6%20in%20the%20Black%20Lodge.) · [a5](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20a7a5&body=Just%20click%20%22Create%22%20to%20play%20a7%20%E2%86%92%20a5%20in%20the%20Black%20Lodge.) |
+| ♟ Pawn | `b7` | [b6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20b7b6&body=Just%20click%20%22Create%22%20to%20play%20b7%20%E2%86%92%20b6%20in%20the%20Black%20Lodge.) · [b5](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20b7b5&body=Just%20click%20%22Create%22%20to%20play%20b7%20%E2%86%92%20b5%20in%20the%20Black%20Lodge.) |
+| ♟ Pawn | `c7` | [c6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20c7c6&body=Just%20click%20%22Create%22%20to%20play%20c7%20%E2%86%92%20c6%20in%20the%20Black%20Lodge.) · [c5](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20c7c5&body=Just%20click%20%22Create%22%20to%20play%20c7%20%E2%86%92%20c5%20in%20the%20Black%20Lodge.) |
+| ♟ Pawn | `d7` | [d6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20d7d6&body=Just%20click%20%22Create%22%20to%20play%20d7%20%E2%86%92%20d6%20in%20the%20Black%20Lodge.) · [d5](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20d7d5&body=Just%20click%20%22Create%22%20to%20play%20d7%20%E2%86%92%20d5%20in%20the%20Black%20Lodge.) |
+| ♟ Pawn | `e7` | [e6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20e7e6&body=Just%20click%20%22Create%22%20to%20play%20e7%20%E2%86%92%20e6%20in%20the%20Black%20Lodge.) · [e5](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20e7e5&body=Just%20click%20%22Create%22%20to%20play%20e7%20%E2%86%92%20e5%20in%20the%20Black%20Lodge.) |
+| ♟ Pawn | `f7` | [f6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20f7f6&body=Just%20click%20%22Create%22%20to%20play%20f7%20%E2%86%92%20f6%20in%20the%20Black%20Lodge.) · [f5](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20f7f5&body=Just%20click%20%22Create%22%20to%20play%20f7%20%E2%86%92%20f5%20in%20the%20Black%20Lodge.) |
+| ♟ Pawn | `g7` | [g6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20g7g6&body=Just%20click%20%22Create%22%20to%20play%20g7%20%E2%86%92%20g6%20in%20the%20Black%20Lodge.) · [g5](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20g7g5&body=Just%20click%20%22Create%22%20to%20play%20g7%20%E2%86%92%20g5%20in%20the%20Black%20Lodge.) |
+| ♟ Pawn | `h7` | [h6](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20h7h6&body=Just%20click%20%22Create%22%20to%20play%20h7%20%E2%86%92%20h6%20in%20the%20Black%20Lodge.) · [h5](https://github.com/bycaiosoares/bycaiosoares/issues/new?title=chess%3A%20h7h5&body=Just%20click%20%22Create%22%20to%20play%20h7%20%E2%86%92%20h5%20in%20the%20Black%20Lodge.) |
 
 </details>
 
 <details>
-<summary>Recent moves (0)</summary>
+<summary>Recent moves (1)</summary>
 
-*No moves played yet. Make the opening move above.*
+| # | Move | Player |
+| :---: | :---: | :--- |
+| 1 | `e2 → e3` | [@bycaiosoares](https://github.com/bycaiosoares) |
 
 </details>
 <!-- CHESS:END -->
