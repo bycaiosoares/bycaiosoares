@@ -1,6 +1,6 @@
 ### Caio Soares
 
-UI/UX, Frontend & Fullstack — explorando ideias novas e construindo por diversão.
+UI/UX, Frontend & Fullstack — explorando ideias novas por diversão.
 
 > *"Se você quer pescar os peixes grandes, precisa ir mais fundo."* — David Lynch
 
